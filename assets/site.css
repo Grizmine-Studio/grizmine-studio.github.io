@@ -120,3 +120,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
   .button::after,.card a::after,.link-list a::after{transition:none}
 }
 
+.site-language { display: inline-flex; gap: .2rem; white-space: nowrap; }
+.site-language button { font: inherit; color: inherit; cursor: pointer; border: 1px solid currentColor; border-radius: .35rem; padding: .2rem .35rem; background: transparent; opacity: .8; }
+.site-language button[aria-pressed="true"] { opacity: 1; background: #e4efff; color: #172235; }
